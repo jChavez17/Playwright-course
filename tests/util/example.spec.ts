@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
+
 import { LoginPage } from '../pageObjects/LoginPage';
-test('Swag Labs', async ({ page}, testInfo) => {
+test('Swag Labs1', async ({ page}, testInfo) => {
   await page.goto('https://www.saucedemo.com/');
   await expect(page).toHaveTitle(/Swag Labs/);
 
